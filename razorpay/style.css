@@ -1,0 +1,25 @@
+#rzp-button1 {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#rzp-button1:hover {
+  background-color: #333;
+  transform: translateY(-1px);
+}
+
+#rzp-button1:active {
+  transform: translateY(1px);
+}
+
+#rzp-button1:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}

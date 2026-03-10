@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="profile-container">
+      <h2>My Profile</h2>
+
+      <div class="profile-info">
+        <p><strong>Name:</strong> <span id="userName">John Doe</span></p>
+        <p>
+          <strong>Email:</strong> <span id="userEmail">john@example.com</span>
+        </p>
+      </div>
+
+      <div class="form-section">
+        <h3>Update Name</h3>
+
+        <input type="text" id="nameInput" placeholder="Enter new name" />
+
+        <button id="updateNameBtn">Update Name</button>
+      </div>
+
+      <div class="form-section">
+        <h3>Change Password</h3>
+
+        <input type="password" id="oldPassword" placeholder="Old Password" />
+
+        <input type="password" id="newPassword" placeholder="New Password" />
+
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm Password"
+        />
+
+        <button id="updatePasswordBtn">Update Password</button>
+      </div>
+
+      <button class="logout-btn" id="logoutBtn">Logout</button>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
